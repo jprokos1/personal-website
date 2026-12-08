@@ -6,7 +6,13 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Jonathan Prokos</title>
-    <meta name="description" content="Lead Security Research Engineer — adversarial AI, binary analysis, DARPA research programs." />
+    <meta name="description" content="Methodology Engineer at MatX: formal verification infrastructure, developer tooling and CI. Previously led security research on DARPA programs at Two Six Technologies." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Jonathan Prokos" />
+    <meta property="og:description" content="Methodology Engineer at MatX: formal verification infrastructure, developer tooling and CI. Previously led security research on DARPA programs." />
+    <meta property="og:image" content="https://jprokos1.github.io/personal-website/img/profile.jpg" />
+    <meta property="og:url" content="https://jprokos1.github.io/personal-website/" />
+    <meta name="twitter:card" content="summary" />
     <link rel="icon" href="./img/favicon.png" type="image/x-icon" />
     <link rel="stylesheet" href="./css/site.css" />
     <style>
@@ -47,7 +53,7 @@
             <li><a href="#skills"><span class="nav-num">04.</span>Skills</a></li>
             <li><a href="#projects"><span class="nav-num">05.</span>Projects</a></li>
             <li><a href="#contact"><span class="nav-num">06.</span>Contact</a></li>
-            <li><a href="https://resume.prokos.us" target="_blank" class="btn btn-primary btn-sm">Resume ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/jonathan-p-546765b3/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">LinkedIn ↗</a></li>
         </ul>
     </nav>
 
@@ -55,13 +61,15 @@
         <div class="hero-content">
             <p class="hero-greeting">Hi, I'm</p>
             <h1 class="hero-name">Jonathan Prokos</h1>
-            <h2 class="hero-title">Lead Security Research Engineer | Active TS</h2>
+            <h2 class="hero-title">Methodology Engineer at MatX</h2>
             <p class="hero-bio">
-                I lead adversarial security research programs spanning ML systems and binary reverse engineering. Based in Arlington, VA.
+                I build the infrastructure that makes verification fast and trustworthy: tooling, CI and developer
+                workflows for MatX's formal verification team. Before that, I led security research on DARPA programs.
+                Based in Arlington, VA.
             </p>
             <div class="hero-cta">
-                <a href="https://resume.prokos.us" target="_blank" class="btn btn-primary">View Resume ↗</a>
-                <a href="./ProkosResume.pdf" download class="btn btn-secondary">Download PDF</a>
+                <a href="#experience" class="btn btn-primary">See My Work ↓</a>
+                <a href="https://www.usenix.org/conference/usenixsecurity23/presentation/prokos" target="_blank" rel="noopener" class="btn btn-secondary">Read My Paper ↗</a>
                 <a href="#contact" class="btn btn-ghost">Get in Touch →</a>
             </div>
             <div class="hero-links">
@@ -84,19 +92,26 @@
             <div class="about-grid">
                 <div class="about-text">
                     <p>
-                        I'm a security researcher and engineer focused on offensive tooling, adversarial machine
-                        learning, and binary vulnerability analysis. I hold a B.S. in Computer Science (Applied Math & Statistics Minor) and an
+                        I'm a methodology engineer at <strong>MatX</strong>, where I work on the tooling, CI pipelines and
+                        developer workflows behind the formal verification team. My background is in security research:
+                        SMT-based program analysis, fuzzing, firmware vulnerability research, FPGA fault simulation and
+                        adversarial machine learning. I hold a B.S. in Computer Science (Applied Math & Statistics Minor) and an
                         M.S. in Security Informatics (
                         <strong><a href="https://www.cs.jhu.edu/news/two-cybersecurity-students-named-2021-gerald-m-masson-fellows/" target="_blank">Masson Fellowship</a></strong>) from
                         <strong>Johns Hopkins University</strong>, where I conducted peer-reviewed research
                         published at <a href="https://www.usenix.org/conference/usenixsecurity23/presentation/prokos" target="_blank">USENIX Security '23</a>.
                     </p>
                     <p>
-                        At <strong>Two Six Technologies</strong>, I am the PI on <a href="https://www.darpa.mil/research/programs/coop-continuous-correctness" target="_blank">COOP</a> and lead the IV&V team conducting hardware fault modeling & evaluation. I serve as the integration lead on a graph-based program, unifying research into a cohesive T&E platform, and I lead the technical direction of proposals by identifying and translating operational gaps into fundable research.
+                        Before MatX, I spent four years at <strong>Two Six Technologies</strong>, most recently as a lead
+                        security research engineer. I was PI on DARPA
+                        <a href="https://www.darpa.mil/research/programs/coop-continuous-correctness" target="_blank">COOP</a>
+                        and on the first phase of
+                        <a href="https://www.darpa.mil/research/programs/hardening-development-toolchains-against-emergent-execution-engines" target="_blank">HARDEN</a>,
+                        and built SMT-based tooling that finds multi-step backdoors 10–100x faster than existing approaches.
                     </p>
                     <p>
-                        I'm drawn to problems at the edge of what's known — particularly where AI capabilities
-                        and security intersect, and where the adversarial angle hasn't been fully mapped.
+                        Lately I'm most interested in agentic software engineering that stays verifiable: agents gated by
+                        compilers and deterministic checks, so their work can be trusted rather than just hoped for.
                     </p>
                 </div>
                 <div class="about-img">
@@ -113,15 +128,29 @@
 
                 <div class="timeline-item">
                     <div class="timeline-meta">
-                        <span class="timeline-date">Oct 2025 – Present</span>
+                        <span class="timeline-date">Dec 2026 – Present</span>
+                        <span class="timeline-company">MatX</span>
+                    </div>
+                    <h3 class="timeline-role">Methodology Engineer</h3>
+                    <ul class="timeline-bullets">
+                        <li>Build the infrastructure and tooling behind MatX's formal verification work: CI pipelines, regression automation and developer workflows that make proofs fast to run and results easy to trust.</li>
+                    </ul>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-meta">
+                        <span class="timeline-date">Oct 2025 – Nov 2026</span>
                         <span class="timeline-company">Two Six Technologies &middot; Arlington, VA</span>
                     </div>
                     <h3 class="timeline-role">Lead Security Research Engineer</h3>
                     <ul class="timeline-bullets">
-                        <li>Lead adversarial security research programs spanning ML systems and binary reverse engineering.</li>
-                        <li>PI on DARPA <a href="https://www.darpa.mil/research/programs/coop-continuous-correctness" target="_blank">COOP</a>, lead IV&V team conducting hardware fault modeling & evaluation.</li>
-                        <li>Integration lead on graph-based program, unifying research into cohesive T&E platform.</li>
-                        <li>Lead technical direction of proposals, identify and translate operational gaps into fundable research.</li>
+                        <li>PI and IV&V lead on DARPA <a href="https://www.darpa.mil/research/programs/coop-continuous-correctness" target="_blank">COOP</a>: built an FPGA fault-simulation environment (Xilinx, Verilog, Vivado) to evaluate other teams' fault detection and correction, including zkVM/SNARK approaches.</li>
+                        <li>Integration lead on a graph-based program, unifying multiple teams' research into one test-and-evaluation platform.</li>
+                        <li>Built an SMT-based Ghidra extension that finds multi-step backdoors in open-source software 10–100x faster than existing tooling; the demo won funding for a full toolkit.</li>
+                        <li>Co-developed a verifiable agentic sandbox for DSL synthesis, with compiler feedback gating each agent step.</li>
+                        <li>Integrated on-prem LLMs into an agentic GitLab runner for PR review and task tracking.</li>
+                        <li>Led an independent security evaluation of next-generation network encryption hardware using agent-driven fuzzing.</li>
+                        <li>Lead writer on $20M+ research proposals.</li>
                     </ul>
                 </div>
 
@@ -132,13 +161,10 @@
                     </div>
                     <h3 class="timeline-role">Senior Security Research Engineer</h3>
                     <ul class="timeline-bullets">
-                        <li>Led first phase of <a href="https://www.darpa.mil/research/programs/hardening-development-toolchains-against-emergent-execution-engines" target="_blank">HARDEN</a> program as Principal Investigator; secured continuation of work through downselection; recovered healthy profit margin from poor financial position.</li>
-                        <li>Developed automated, scalable vulnerability analysis pipeline targeting UEFI and Linux kernel "<a href="https://langsec.org/papers/Bratus.pdf" target="_blank">weird machines</a>" using CI/CD infra to identify and chain exploitation primitives.</li>
-                        <li>Led 3 direct reports on 5G/NR wireless program, presented biweekly findings to team & customer.</li>
-                        <li>Led technical direction of DARPA proposal focused on deriving demographic info from code.</li>
-                        <li>Led discussions with internal & external partners to develop finalized text & figures.</li>
-                        <li>Interface directly with customers to interpret high level requirements and provide technical insight.</li>
-                        <li>Delivered high-priority demos and technical reports under compressed timelines across programs.</li>
+                        <li>PI on the first phase of DARPA <a href="https://www.darpa.mil/research/programs/hardening-development-toolchains-against-emergent-execution-engines" target="_blank">HARDEN</a>: led development of Maestro, a plugin-based FastAPI platform that runs firmware-analysis tools as one CI pipeline, and an automated pipeline that chains exploitation primitives in UEFI and Linux kernel "<a href="https://langsec.org/papers/Bratus.pdf" target="_blank">weird machines</a>"; secured program continuation through downselection.</li>
+                        <li>Managed 3 direct reports on a 5G NR wireless program; briefed findings to the team and government customer every two weeks.</li>
+                        <li>Led the technical direction of a DARPA proposal on code attribution.</li>
+                        <li>Worked directly with customers to turn high-level requirements into technical plans, and delivered high-priority demos and reports on compressed timelines.</li>
                     </ul>
                 </div>
 
@@ -149,13 +175,11 @@
                     </div>
                     <h3 class="timeline-role">Staff Security Research Engineer</h3>
                     <ul class="timeline-bullets">
-                        <li>Developed binary similarity analysis framework utilizing elasticsearch database for efficient search.</li>
-                        <li>Published <a href="https://twosixtech.com/blog/hashashin-update/" target="_blank">blog post</a> outlining development process to bolster company brand.</li>
-                        <li>SME on red/blue AI program; built adversarial testing platform to evaluate defensive robustness.</li>
-                        <li>Developed multimodal attacks to bypass SOA defenses with constrained threat models.</li>
-                        <li>Developed dataflow analysis for COTS vulnerability detection platform using Neo4j & BinaryNinja.</li>
-                        <li>Built ML data pipeline for audio-physical side-channel analysis project; packaged final deliverable.</li>
-                        <li>Mentored summer intern across multiple cycles; returned for PhD co-op work.</li>
+                        <li>Subject-matter expert on a red/blue AI program: built an adversarial testing platform and multimodal attacks that bypassed state-of-the-art defenses under constrained threat models.</li>
+                        <li>Built an Elasticsearch-backed binary similarity framework for large-scale malware search, and wrote the company <a href="https://twosixtech.com/blog/hashashin-update/" target="_blank">blog post</a> on it.</li>
+                        <li>Developed dataflow analysis for a COTS vulnerability-detection platform using Neo4j and Binary Ninja.</li>
+                        <li>Built the ML data pipeline and final deliverable for an audio-physical side-channel analysis project.</li>
+                        <li>Mentored a summer intern across multiple cycles.</li>
                     </ul>
                 </div>
 
@@ -204,9 +228,15 @@
                 <div class="skill-group">
                     <h4>Languages</h4>
                     <div class="tags">
-                        <span>Python</span><span>C</span><span>C++</span><span>Java</span><span>Bash</span>
-                        <span>HTML/CSS</span><span>JQuery</span><span>MatLab</span><span>R</span><span>Golang</span>
-                        <span>x86</span><span>Rust</span>
+                        <span>Python</span><span>C</span><span>C++</span><span>Rust</span><span>Golang</span>
+                        <span>Java</span><span>Bash</span><span>SQL</span><span>Verilog</span><span>x86</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h4>Verification & Analysis</h4>
+                    <div class="tags">
+                        <span>Formal verification</span><span>SMT solvers</span><span>Fuzzing</span>
+                        <span>FPGA fault simulation</span><span>Static binary analysis</span><span>Threat modeling</span>
                     </div>
                 </div>
                 <div class="skill-group">
@@ -219,23 +249,22 @@
                 <div class="skill-group">
                     <h4>ML / AI</h4>
                     <div class="tags">
-                        <span>PyTorch</span><span>TensorFlow</span><span>Adversarial ML</span>
-                        <span>Agentic AI systems</span><span>MLOps</span><span>Slurm</span>
+                        <span>Agentic coding workflows</span><span>Deterministic verification of AI output</span>
+                        <span>PyTorch</span><span>TensorFlow</span><span>Adversarial ML</span><span>Slurm</span>
                     </div>
                 </div>
                 <div class="skill-group">
-                    <h4>DevOps & Infra</h4>
+                    <h4>CI & Infrastructure</h4>
                     <div class="tags">
-                        <span>Docker</span><span>Git</span><span>CI/CD</span><span>ElasticSearch</span>
-                        <span>Neo4j</span><span>Linux/Unix</span><span>T&E platform dev</span>
+                        <span>GitHub Actions</span><span>GitLab CI/CD</span><span>Docker</span><span>Git</span>
+                        <span>FastAPI</span><span>make/CMake</span><span>Elasticsearch</span><span>Neo4j</span><span>Linux</span>
                     </div>
                 </div>
                 <div class="skill-group">
-                    <h4>Domains & Interests</h4>
+                    <h4>Leadership</h4>
                     <div class="tags">
-                        <span>Autonomous systems security</span><span>Threat modeling</span><span>Binary RE</span>
-                        <span>Privacy</span><span>Proposal writing</span><span>Customer engagement</span>
-                        <span>Agile/Scrum</span><span>Program & People management</span>
+                        <span>Principal Investigator on DARPA programs</span><span>People management</span>
+                        <span>Proposal writing</span><span>Customer engagement</span>
                     </div>
                 </div>
             </div>
@@ -308,19 +337,16 @@
             <h2 class="section-title"><span class="accent">06.</span> Contact</h2>
             <div class="contact-content">
                 <p>
-                    I'm open to new opportunities and conversations. Whether you have a role to discuss,
-                    want to talk security research, or just want to say hello — feel free to reach out.
+                    Want to talk verification infrastructure, security research or agentic tooling?
+                    I'm happy to hear from you.
                 </p>
                 <div class="contact-info" style="margin-bottom: 2rem;">
-                    <p><strong>Phone:</strong> <a href="tel:+15613166908">(561) 316-6908 (VoIP)</a></p>
                     <p><strong>Email:</strong> <a href="mailto:jobs@prokos.us">jobs@prokos.us</a></p>
                 </div>
                 <a href="mailto:jobs@prokos.us" class="btn btn-primary btn-lg">Say Hello →</a>
                 <div class="contact-links">
                     <a href="https://github.com/jprokos1" target="_blank">GitHub</a>
                     <a href="https://www.linkedin.com/in/jonathan-p-546765b3/" target="_blank">LinkedIn</a>
-                    <a href="https://resume.prokos.us" target="_blank">Resume</a>
-                    <a href="./ProkosResume.pdf" download>Download PDF</a>
                 </div>
             </div>
         </div>

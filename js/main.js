@@ -59,9 +59,8 @@ var files = (function () {
         }
     };
     Singleton.defaultOptions = {
-        "about.txt": "My name is Jonathan Prokos\nI work on computers.",
+        "about.txt": "My name is Jonathan Prokos\nMethodology Engineer at MatX.\nI build verification infrastructure and developer tooling.",
         "contact.txt": "jobs@prokos.us",
-	"resume.txt": "https://resume.prokos.us",
         "linkedin.txt": "https://www.linkedin.com/in/jonathan-p-546765b3/",
         "github.txt": "https://github.com/jprokos1"
     };

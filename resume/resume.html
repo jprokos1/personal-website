@@ -14,10 +14,11 @@
   .contact { font-size: 10pt; color: #444; }
   h2 { color: #1f4e9c; font-size: 12.5pt; margin: 9pt 0 3pt; padding-bottom: 1pt; border-bottom: 1.2px solid #111; text-transform: uppercase; letter-spacing: .02em; }
   .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
-  .org { font-weight: bold; margin-top: 4pt; }
-  .role { font-weight: bold; }
-  .sub { color: #1f4e9c; margin-top: 3pt; }
-  .date { font-weight: bold; white-space: nowrap; }
+  .org { font-weight: bold; font-size: 11.5pt; margin-top: 6pt; }
+  .org .loc { font-weight: bold; font-size: 11pt; }
+  .role { font-style: italic; margin-top: 1.5pt; }
+  .role .date { font-style: normal; font-weight: normal; }
+  .date { white-space: nowrap; }
   ul { margin: 1pt 0 2pt; padding-left: 17pt; }
   li { margin: 0.5pt 0; }
   p { margin: 0; }
@@ -35,34 +36,34 @@
 <p>Software engineer and former DARPA principal investigator building verification infrastructure, automated analysis tooling and CI-driven workflows. Background in SMT-based program analysis, fuzzing, firmware security, FPGA fault simulation and adversarial ML; recently, agentic engineering gated by compilers and deterministic checks.</p>
 
 <h2>Experience</h2>
-<div class="row org"><span>MatX</span><span class="date">Dec 2026 – Present</span></div>
-<p class="role">Methodology Engineer</p>
+<div class="row org"><span>MatX</span><span class="loc"></span></div>
+<div class="row role"><span>Methodology Engineer</span><span class="date">Dec 2026 – Present</span></div>
 <ul>
   <li>Build the infrastructure and tooling behind MatX's formal verification work: CI pipelines, regression automation and developer workflows that make proofs fast to run and results easy to trust.</li>
 </ul>
 
-<div class="row org"><span>Two Six Technologies · Arlington, VA</span><span class="date">Jul 2022 – Nov 2026</span></div>
-<div class="row"><span class="role">Lead Security Research Engineer</span><span class="date">Oct 2025 – Nov 2026</span></div>
+<div class="row org"><span>Two Six Technologies</span><span class="loc">Arlington, VA</span></div>
+<div class="row role"><span>Lead Security Research Engineer</span><span class="date">Oct 2025 – Nov 2026</span></div>
 <ul>
   <li>PI and IV&amp;V lead on DARPA <a href="https://www.darpa.mil/research/programs/coop-continuous-correctness">COOP</a>: built an FPGA fault-simulation environment (Xilinx, Verilog, Vivado) to evaluate other teams' fault detection and correction, including zkVM/SNARK approaches.</li>
   <li>Built an SMT-based Ghidra extension that finds multi-step backdoors in open-source software 10–100x faster than existing tooling; the demo won funding for a full toolkit.</li>
   <li>Co-developed a verifiable agentic sandbox for DSL synthesis, with compiler feedback gating each agent step; added on-prem LLM PR review to GitLab CI.</li>
-  <li>Led an independent security evaluation of next-generation network encryption hardware using agent-driven fuzzing.</li>
-  <li>Integration lead unifying multiple teams' research into one test-and-evaluation platform; lead writer on $20M+ proposals.</li>
+  <li>Led a security evaluation of next-generation network encryption hardware with agent-driven fuzzing.</li>
+  <li>Integration lead unifying several teams' research into one T&amp;E platform; lead writer on $20M+ proposals.</li>
 </ul>
-<div class="row"><span class="role">Senior Security Research Engineer</span><span class="date">Jan 2024 – Sep 2025</span></div>
+<div class="row role"><span>Senior Security Research Engineer</span><span class="date">Jan 2024 – Sep 2025</span></div>
 <ul>
   <li>PI on the first phase of DARPA <a href="https://www.darpa.mil/research/programs/hardening-development-toolchains-against-emergent-execution-engines">HARDEN</a>: led development of Maestro, a plugin-based FastAPI platform that runs firmware-analysis tools as one CI pipeline and chains exploitation primitives in UEFI and Linux kernels; secured continuation through downselection.</li>
   <li>Managed 3 direct reports on a 5G NR wireless program; briefed the government customer every two weeks.</li>
 </ul>
-<div class="row"><span class="role">Staff Security Research Engineer</span><span class="date">Jul 2022 – Dec 2023</span></div>
+<div class="row role"><span>Staff Security Research Engineer</span><span class="date">Jul 2022 – Dec 2023</span></div>
 <ul>
   <li>Subject-matter expert on a red/blue AI program: built an adversarial testing platform and multimodal attacks that bypassed state-of-the-art defenses under constrained threat models.</li>
   <li>Built an Elasticsearch-backed binary similarity framework for large-scale malware search (<a href="https://twosixtech.com/blog/hashashin-update/">blog post</a>) and dataflow analysis for a COTS vulnerability-detection platform (Neo4j, Binary Ninja).</li>
 </ul>
 
-<div class="row org"><span>Matthew Green Lab, Johns Hopkins Information Security Institute</span><span class="date">Jun 2020 – Jun 2022</span></div>
-<p class="role">Research Assistant</p>
+<div class="row org"><span>Matthew Green Lab, Johns Hopkins Information Security Institute</span><span class="loc">Baltimore, MD</span></div>
+<div class="row role"><span>Research Assistant</span><span class="date">Jun 2020 – Jun 2022</span></div>
 <ul>
   <li>First author and presenter, <a href="https://www.usenix.org/conference/usenixsecurity23/presentation/prokos">USENIX Security '23</a>: black-box attacks (forced collisions, evasion noise masks) showing adaptive privacy attacks are practical against perceptual hashing (PhotoDNA, PDQ).</li>
 </ul>
